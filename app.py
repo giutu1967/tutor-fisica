@@ -59,4 +59,4 @@ interfaccia = gr.ChatInterface(
     description="Scrivi qui il testo del problema o il tuo ragionamento. Ti aiuterò passo dopo passo!"
 )
 
-interfaccia.launch(server_name="0.0.0.0",server_port=int(os.environ.get("PORT", 7860)
+interfaccia.launch(server_name="0.0.0.0",server_port=int(os.environ.get("PORT", 7860)))
